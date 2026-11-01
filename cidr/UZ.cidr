@@ -1,4 +1,4 @@
-# IP address data are based on MaxMind GeoLite2 data released under https://www.maxmind.com/en/geolite2/eula ; generated at 2026-10-25 07:59 @ runnervmtai0g
+# IP address data are based on MaxMind GeoLite2 data released under https://www.maxmind.com/en/geolite2/eula ; generated at 2026-11-01 09:56 @ runnervm48cm3
 2.57.149.0/24
 5.133.120.0/22
 5.182.26.0/24
@@ -84,6 +84,7 @@
 87.81.249.184/31
 87.81.250.184/31
 87.81.251.184/31
+87.81.253.184/31
 87.192.224.0/19
 87.237.232.0/21
 89.31.28.0/22
