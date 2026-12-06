@@ -1,4 +1,4 @@
-# IP address data are based on MaxMind GeoLite2 data released under https://www.maxmind.com/en/geolite2/eula ; generated at 2026-11-29 11:19 @ runnervm0j63q
+# IP address data are based on MaxMind GeoLite2 data released under https://www.maxmind.com/en/geolite2/eula ; generated at 2026-12-06 11:15 @ runnervmdxvd2
 2001:470:d:199::/64
 2001:470:19:386::/64
 2001:470:24:212::/64
@@ -333,7 +333,6 @@
 2a04:5f40::/29
 2a04:f0c0::/29
 2a05:8700::/29
-2a06:a000:1e8::/48
 2a06:a003::/32
 2a06:e8c0::/29
 2a06:f907:4000::/36
@@ -381,6 +380,7 @@
 2a0c:16c0::/31
 2a0c:16c4::/30
 2a0c:8d00::/29
+2a0c:9e05:d700::/40
 2a0d:1740::/32
 2a0d:3344:2f00::/40
 2a0d:3344:7a00::/40
@@ -408,20 +408,7 @@
 2a0f:cdc6:600::/39
 2a0f:cdc6:800::/37
 2a0f:cdc6:1000::/36
-2a0f:cdc6:2000::/43
-2a0f:cdc6:2020::/44
-2a0f:cdc6:2030::/47
-2a0f:cdc6:2032::/48
-2a0f:cdc6:2035::/48
-2a0f:cdc6:2036::/47
-2a0f:cdc6:2038::/45
-2a0f:cdc6:2040::/42
-2a0f:cdc6:2080::/41
-2a0f:cdc6:2100::/40
-2a0f:cdc6:2200::/39
-2a0f:cdc6:2400::/38
-2a0f:cdc6:2800::/37
-2a0f:cdc6:3000::/36
+2a0f:cdc6:2000::/35
 2a0f:cdc6:4000::/34
 2a0f:cdc6:8000::/33
 2a0f:cdc7::/32
