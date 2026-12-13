@@ -1,4 +1,4 @@
-# IP address data are based on MaxMind GeoLite2 data released under https://www.maxmind.com/en/geolite2/eula ; generated at 2026-12-06 11:15 @ runnervmdxvd2
+# IP address data are based on MaxMind GeoLite2 data released under https://www.maxmind.com/en/geolite2/eula ; generated at 2026-12-13 16:54 @ runnervmdxvd2
 2001:470:8:337::/64
 2001:470:8:5c7::/64
 2001:470:b:d::/64
@@ -165,7 +165,9 @@
 2a02:26f7:c785:d248::/62
 2a02:26f7:c786:4000::/64
 2a02:26f7:c787:4000::/64
-2a02:26f7:c788::/48
+2a02:26f7:c788:4000::/64
+2a02:26f7:c788:d240::/61
+2a02:26f7:c788:d248::/62
 2a02:26f7:c789:4000::/64
 2a04:4e41:64:d200::/55
 2a04:4e41:68:d200::/55
